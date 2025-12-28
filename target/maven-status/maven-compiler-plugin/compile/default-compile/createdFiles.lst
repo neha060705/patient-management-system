@@ -1,0 +1,6 @@
+com\example\patientmanagement\WebController.class
+com\example\patientmanagement\Patient.class
+com\example\patientmanagement\PatientController.class
+com\example\patientmanagement\PatientService.class
+com\example\patientmanagement\PatientManagementApplication.class
+com\example\patientmanagement\PatientRepository.class
